@@ -1,0 +1,9 @@
+{
+  "title": "Contacts App: Angular + Node.js, Spring Boot, MySQL",
+  "project": "Fullstack-Java-app",
+  "summary": "One request from the browser through the Angular app and the Node.js UI server, into Spring Boot's controller, service and repository, and on to MySQL. Also shows Flyway, the error handler and the three Docker containers.",
+  "repository": "https://github.com/sudharayarao/Fullstack-Java-app",
+  "revision": "1bb8d556599e04d540a4c7f355595100d8b00aee",
+  "type": "architecture",
+  "added": "2026-12-05"
+}

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Architecture · Sudha Rayarao</title>
+  <meta name="description" content="Interactive architecture diagrams for Sudha Rayarao's projects.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f766e'/%3E%3Cg fill='%23fff'%3E%3Crect x='12' y='14' width='16' height='12' rx='2'/%3E%3Crect x='36' y='14' width='16' height='12' rx='2'/%3E%3Crect x='24' y='38' width='16' height='12' rx='2'/%3E%3C/g%3E%3Cpath d='M20 26v6h24v-6M32 32v6' stroke='%23fff' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+  <style>
+    :root { --bg:#f6f7f9; --card:#fff; --ink:#14181f; --mute:#5b6472; --line:#e2e6ec; --accent:#0f766e; color-scheme: light dark; }
+    @media (prefers-color-scheme: dark) { :root { --bg:#0e1116; --card:#161b22; --ink:#e6edf3; --mute:#8b95a3; --line:#262d36; --accent:#2dd4bf; } }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    main { max-width:1120px; margin:0 auto; padding:48px 24px 64px; }
+    header h1 { font-size:2.4rem; margin:0 0 6px; letter-spacing:-.02em; }
+    header p { color:var(--mute); margin:0 0 36px; max-width:680px; }
+    a { color:var(--accent); }
+    h2 { font-size:1.25rem; margin:32px 0 16px; border-bottom:1px solid var(--line); padding-bottom:8px; }
+    h2 span { color:var(--mute); font-weight:400; font-size:.9rem; margin-left:8px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(320px, 1fr)); gap:20px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; display:flex; flex-direction:column; }
+    .thumb { display:block; aspect-ratio:16/10; background:#0b0f14; overflow:hidden; }
+    .thumb img { width:100%; height:100%; object-fit:cover; object-position:top left; transition:transform .3s; }
+    .card:hover .thumb img { transform:scale(1.03); }
+    .nothumb { display:grid; place-items:center; height:100%; color:#8b95a3; text-transform:uppercase; letter-spacing:.1em; font-size:.8rem; }
+    .body { padding:16px 18px 18px; }
+    .body h3 { margin:2px 0 8px; font-size:1.05rem; line-height:1.35; }
+    .body h3 a { color:inherit; text-decoration:none; }
+    .body p { margin:0 0 10px; color:var(--mute); font-size:.93rem; }
+    .meta { text-transform:uppercase; letter-spacing:.08em; font-size:.72rem !important; }
+    .links { display:flex; gap:16px; margin:0 !important; }
+    .links a { font-weight:600; text-decoration:none; }
+    footer { margin-top:48px; color:var(--mute); font-size:.85rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Architecture</h1>
+      <p>Interactive architecture diagrams for my projects. Each one is drawn from the project's source code: open a diagram to explore it, follow a component to its code, and switch between light and dark themes.</p>
+    </header>
+    <section>
+      <h2>Fullstack-Java-app <span>1 diagram</span></h2>
+      <div class="grid">
+      <article class="card">
+        <a class="thumb" href="diagrams/fullstack-java-app/contacts-app.html"><img src="diagrams/fullstack-java-app/contacts-app.png" alt="" loading="lazy"></a>
+        <div class="body">
+          <p class="meta">architecture · 2026-12-05</p>
+          <h3><a href="diagrams/fullstack-java-app/contacts-app.html">Contacts App: Angular + Node.js, Spring Boot, MySQL</a></h3>
+          <p>One request from the browser through the Angular app and the Node.js UI server, into Spring Boot&#39;s controller, service and repository, and on to MySQL. Also shows Flyway, the error handler and the three Docker containers.</p>
+          <p class="links"><a href="diagrams/fullstack-java-app/contacts-app.html">Open diagram →</a> <a href="https://github.com/sudharayarao/Fullstack-Java-app/tree/1bb8d556599e04d540a4c7f355595100d8b00aee">Source code</a></p>
+        </div>
+      </article>
+      </div>
+    </section>
+    <footer>1 diagram · made with <a href="https://github.com/tt-a1i/archify">Archify</a> · <a href="https://sudharayarao.dev/">sudharayarao.dev</a></footer>
+  </main>
+</body>
+</html>
